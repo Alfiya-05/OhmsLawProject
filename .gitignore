@@ -1,0 +1,21 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+[Qq]uest[Bb]uild/
+[Bb]uild/
+[Bb]uilds/
+
+.vs/
+.idea/
+.vscode/
+
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+# Temporary development and APK analysis
+scratch/

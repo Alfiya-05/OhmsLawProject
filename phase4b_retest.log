@@ -1,0 +1,1788 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.10f1 (e35f0c77bd8e) revision 14901004'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Alfiya" at "2026-11-22T12:26:29.9276418Z"
+OS: 'Windows 11  (10.0.26200) CoreSingleLanguage' Language: 'en' Physical Memory: 16159 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-22T12:26:29Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.10f1\Editor\Unity.exe
+-quit
+-batchmode
+-projectPath
+D:\Unity\FinalOhmsLawProject
+-executeMethod
+FinalOhmsLaw.XR.Editor.Phase4BVerifier.RunPhase4BVerification
+-logFile
+D:\Unity\FinalOhmsLawProject\phase4b_retest.log
+Successfully changed project path to: D:\Unity\FinalOhmsLawProject
+D:/Unity/FinalOhmsLawProject
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [29268]  Target information:
+
+Player connection [29268]  * "[IP] 192.168.43.24 [Port] 55504 [Flags] 2 [Guid] 915684192 [EditorId] 915684192 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-76OJKVJR) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [29268] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [29268] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-37044" after 0.3 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              48e9e28c805f44b9a179af6eda32daf0
+  Correlation Id:          cca04e0940e3a34781a641d123b213b4
+  External correlation Id: 814731501302801111
+  Machine Id:              q3Okr1zehCPAcnIyhu1fIE6GDE0=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Alfiya" (connect: 0.00s, validation: 0.00s, handshake: 2.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Alfiya-notifications" at "2026-11-22T12:26:31.986079Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469873402827-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 2.07s
+[Licensing::Module] Licensing is initialized (took 1.47s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 0.59 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.10f1 (e35f0c77bd8e)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Unity/FinalOhmsLawProject/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3050 6GB Laptop GPU (ID=0x25ec)
+    Vendor:   NVIDIA
+    VRAM:     6001 MB
+    Driver:   32.0.15.9636
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56044
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001837 seconds.
+- Loaded All Assemblies, in  0.372 seconds
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.392 seconds
+Domain Reload Profiling: 761ms
+	BeginReloadAssembly (132ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (15ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (49ms)
+	LoadAllAssembliesAndSetupDomain (145ms)
+		LoadAssemblies (114ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (142ms)
+			TypeCache.Refresh (140ms)
+				TypeCache.ScanAssembly (129ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (392ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (357ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (47ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (79ms)
+			ProcessInitializeOnLoadAttributes (153ms)
+			ProcessInitializeOnLoadMethodAttributes (73ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+Package Manager log level set to [2]
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 63 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.10 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.ai.navigation@c33a115e9883)
+    com.unity.burst@1.8.31 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.burst@bfa84123c21a)
+    com.unity.collab-proxy@2.11.3 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.collab-proxy@e566cd3e7623)
+    com.unity.ide.rider@3.0.39 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.ide.rider@4504839d03f7)
+    com.unity.ide.visualstudio@2.0.26 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.18.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.inputsystem@57d0e36f6123)
+    com.unity.timeline@1.8.10 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.timeline@7f8b2fb101b6)
+    com.unity.visualscripting@1.9.9 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.visualscripting@191c0d7e3b69)
+    com.unity.xr.interaction.toolkit@3.3.2 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.xr.interaction.toolkit@8a8cfde33e41)
+    com.unity.xr.management@4.5.4 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.xr.management@e3a3882b360a)
+    com.unity.xr.oculus@4.5.6 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.xr.oculus@84f8a430236b)
+    com.unity.xr.openxr@1.16.1 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.xr.openxr@ef0033a586bf)
+    com.unity.xr.core-utils@2.5.3 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.xr.core-utils@f0450cbac8d6)
+    com.unity.xr.legacyinputhelpers@2.1.13 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.xr.legacyinputhelpers@9535ff2c27ac)
+    com.unity.mathematics@1.3.3 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.searcher@4.9.4 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.searcher@d45a78918735)
+    com.unity.collections@2.6.2 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.collections@aea9d3bd5e19)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.2.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.test-framework.performance@0840f58e4562)
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.render-pipelines.universal@17.3.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.render-pipelines.universal@37e0d4fc2503)
+    com.unity.test-framework@1.6.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.ugui@2.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.ugui@bb329a87fcdc)
+    com.unity.modules.accessibility@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.render-pipelines.core@17.3.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.render-pipelines.core@04ab0eefa0c3)
+    com.unity.shadergraph@17.3.0 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.shadergraph@c8830f61858d)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+[Subsystems] Looking for new subsystems at path D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.xr.oculus@84f8a430236b
+[Subsystems] Novel subsystem found at Library/PackageCache/com.unity.xr.oculus@84f8a430236b/Runtime/UnitySubsystemsManifest.json
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Unity/FinalOhmsLawProject/Assets
+[Subsystems] Discovering subsystems at path D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.xr.oculus@84f8a430236b
+[Subsystems] No descriptors matched for  examples in Library/PackageCache/com.unity.xr.oculus@84f8a430236b/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in Library/PackageCache/com.unity.xr.oculus@84f8a430236b/Runtime/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in Library/PackageCache/com.unity.xr.oculus@84f8a430236b/Runtime/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in Library/PackageCache/com.unity.xr.oculus@84f8a430236b/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] Discovering subsystems at path D:\Unity\FinalOhmsLawProject\Library\PackageCache\com.unity.xr.openxr@ef0033a586bf
+[Subsystems] No descriptors matched for  examples in Library/PackageCache/com.unity.xr.openxr@ef0033a586bf/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in Library/PackageCache/com.unity.xr.openxr@ef0033a586bf/Runtime/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in Library/PackageCache/com.unity.xr.openxr@ef0033a586bf/Runtime/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in Library/PackageCache/com.unity.xr.openxr@ef0033a586bf/Runtime/UnitySubsystemsManifest.json.
+[Package Manager] Done registering packages in 0.03 seconds
+Asset Packages/com.unity.render-pipelines.universal/Tests/Editor/Tools/Converters/ReadonlyMaterialConverter/ReadonlyMaterialConverterTests.MaterialReferenceBuilder.cs has no meta file, but it's in an immutable folder. The asset will be ignored.
+Asset Packages/com.unity.render-pipelines.universal/Tests/Editor/Tools/Converters/ReadonlyMaterialConverter/ReadonlyMaterialConverterTests.MaterialReferenceChanger.cs has no meta file, but it's in an immutable folder. The asset will be ignored.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: D:\Unity\FinalOhmsLawProject\
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping application/grpc - - 200 - application/grpc 34.8673ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.10f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Unity/FinalOhmsLawProject
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.3.10f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.3.10f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.3.10f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+DisplayProgressbar: Compiling Scripts
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Burst.Cecil, Version=0.11.6.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.burst@bfa84123c21a\Unity.Burst.CodeGen\Unity.Burst.Cecil.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Mono.Cecil, Version=0.11.5.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors application/grpc - - 200 - application/grpc 48.1312ms
+ExitCode: 0 Duration: 0s274ms
+[ 928/1205  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.24 seconds), 1 items updated, 1205 evaluated
+AssetDatabase: script compilation time: 0.705531s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.828 seconds
+Refreshing native plugins compatible for Editor in 5.71 ms, found 12 plugins.
+Native extension for WindowsStandalone target not found
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+[XR] OculusXRPlugin: registering subsystems
+[Subsystems] OculusXRPlugin successfully registered Provider for oculus display
+[XR] Oculus Input lifecycle provider registered.
+[Subsystems] OculusXRPlugin successfully registered Provider for oculus input
+[Subsystems] OculusXRPlugin successfully registered Provider for oculus display
+[XR] OVRP version 1.207.0
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.138 seconds
+Domain Reload Profiling: 3963ms
+	BeginReloadAssembly (296ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (161ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (29ms)
+	LoadAllAssembliesAndSetupDomain (457ms)
+		LoadAssemblies (311ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (240ms)
+			TypeCache.Refresh (161ms)
+				TypeCache.ScanAssembly (148ms)
+			BuildScriptInfoCaches (63ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (3139ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2895ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (21ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (166ms)
+			ProcessInitializeOnLoadAttributes (2591ms)
+			ProcessInitializeOnLoadMethodAttributes (106ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Asset Pipeline Refresh (id=9291931df99b40041bcf728ac6452b49): Total: 5.217 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3553 ms
+		Asset DB Callback time: managed=39 ms, native=36 ms
+		Scripting: domain reloads=1, domain reload time=828 ms, compile time=710 ms, other=49 ms
+		Project Asset Count: scripts=1654, non-scripts=2690
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 38.078ms
+	ApplyChangesToAssetFolders: 0.503ms
+	Scan: 87.021ms
+	OnSourceAssetsModified: 0.002ms
+	CategorizeAssetsWithTransientArtifact: 49.733ms
+	ProcessAssetsWithTransientArtifactChanges: 76.034ms
+	CategorizeAssets: 62.623ms
+	ImportOutOfDateAssets: 3158.543ms (2447.112ms without children)
+		CompileScripts: 709.564ms
+		ReloadNativeAssets: 0.039ms
+		UnloadImportedAssets: 0.702ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.667ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.458ms
+	PostProcessAllAssets: 39.441ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 2.457ms
+	PersistCurrentRevisions: 0.134ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 5.875ms
+	Untracked: 1702.750ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 2.176ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-FinalOhmsLawProject
+Unloading 21 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7418 unused Assets / (7.7 MB). Loaded Objects now: 8268.
+Memory consumption went from 219.1 MB to 211.4 MB.
+Total: 11.070100 ms (FindLiveObjects: 0.536200 ms CreateObjectMapping: 0.576800 ms MarkObjects: 6.277600 ms  DeleteObjects: 3.677900 ms)
+
+=================================================
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:19)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 19)
+
+=== PHASE 4B EXPERIMENT & MEASUREMENT VERIFICATION ===
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:20)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 20)
+
+=================================================
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:21)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 21)
+
+Opening scene 'Assets/Scenes/OhmLab.unity'
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/OhmLab.unity'
+	Deserialize:            64.511 ms
+	Integration:            317.839 ms
+	Integration of assets:  1.749 ms
+	Thread Wait Time:       0.198 ms
+	Total Operation Time:   384.298 ms
+Unloading 2 unused Assets / (1.0 KB). Loaded Objects now: 11184.
+Memory consumption went from 213.4 MB to 213.4 MB.
+Total: 9.727200 ms (FindLiveObjects: 0.786700 ms CreateObjectMapping: 0.745000 ms MarkObjects: 8.152500 ms  DeleteObjects: 0.041800 ms)
+
+PASS [1]: ElectricalCircuitEngine found and initialized.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:43)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 43)
+
+[ExperimentManager] Created runtime XR_EventSystem with XRUIInputModule.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Education.ExperimentManager:EnsureEventSystemAndCamera () (at Assets/Scripts/Education/ExperimentManager.cs:70)
+FinalOhmsLaw.Education.ExperimentManager:Initialize () (at Assets/Scripts/Education/ExperimentManager.cs:55)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:61)
+
+(Filename: Assets/Scripts/Education/ExperimentManager.cs Line: 70)
+
+[LiveGraphDisplay] Graph cleared.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Education.LiveGraphDisplay:ClearGraph () (at Assets/Scripts/Education/LiveGraphDisplay.cs:300)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:124)
+
+(Filename: Assets/Scripts/Education/LiveGraphDisplay.cs Line: 300)
+
+[LiveGraphDisplay] Cannot record measurement: BatteryValid=True, SwitchValid=True, CircuitValid=False, Current=0.00mA
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:253)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:125)
+
+(Filename: Assets/Scripts/Education/LiveGraphDisplay.cs Line: 253)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:254)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:125)
+
+[Assets/Scripts/Education/LiveGraphDisplay.cs line 254]
+
+PASS [TEST 1]: Disconnected circuit successfully rejected measurement recording.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:133)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 133)
+
+Setting linear velocity of a kinematic body is not supported.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Rigidbody:set_linearVelocity (UnityEngine.Vector3)
+FinalOhmsLaw.Interaction.ComponentPlacementSocket:PlaceComponent (UnityEngine.GameObject) (at Assets/Scripts/Interaction/ComponentPlacementSocket.cs:77)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:88)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/XR/Editor/Phase4BVerifier.cs line 88]
+
+Setting angular velocity of a kinematic body is not supported.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Rigidbody:set_angularVelocity (UnityEngine.Vector3)
+FinalOhmsLaw.Interaction.ComponentPlacementSocket:PlaceComponent (UnityEngine.GameObject) (at Assets/Scripts/Interaction/ComponentPlacementSocket.cs:78)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:88)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/XR/Editor/Phase4BVerifier.cs line 88]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.ComponentPlacementSocket:PlaceComponent (UnityEngine.GameObject) (at Assets/Scripts/Interaction/ComponentPlacementSocket.cs:97)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:88)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/XR/Editor/Phase4BVerifier.cs line 88]
+
+[ComponentPlacementSocket] Battery_Pack placed in Battery_Bay
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.ComponentPlacementSocket:PlaceComponent (UnityEngine.GameObject) (at Assets/Scripts/Interaction/ComponentPlacementSocket.cs:101)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:88)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/ComponentPlacementSocket.cs Line: 101)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:92)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:92)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Battery_Pos <--> Wire_1_Red_PlugA (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:92)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:93)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:93)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Switch_In <--> Wire_1_Red_PlugB (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:93)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:96)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:96)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Switch_Out <--> Wire_2_Orange_PlugA (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:96)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:97)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:97)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Resistor_A <--> Wire_2_Orange_PlugB (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:97)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:100)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:100)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Resistor_B <--> Wire_3_Green_PlugA (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:100)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:101)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:101)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Rheo_In <--> Wire_3_Green_PlugB (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:101)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:104)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:104)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Rheo_Out <--> Wire_4_Blue_PlugA (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:104)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:105)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:105)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Ammeter_Pos <--> Wire_4_Blue_PlugB (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:105)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:108)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:108)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Ammeter_Neg <--> Wire_5_Black_PlugA (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:108)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:109)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:109)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Battery_Neg <--> Wire_5_Black_PlugB (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:109)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:112)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:112)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Voltmeter_Pos <--> Wire_6_Purple_PlugA (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:112)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:113)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:113)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Resistor_A2 <--> Wire_6_Purple_PlugB (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:113)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:116)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:116)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Voltmeter_Neg <--> Wire_7_Cyan_PlugA (Total plugs: 1/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:116)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:253)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:117)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 253]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:254)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:117)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+[Assets/Scripts/Interaction/TerminalSocket.cs line 254]
+
+[TerminalSocket] Connected: Term_Resistor_B <--> Wire_7_Cyan_PlugB (Total plugs: 2/2)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.TerminalSocket:TryConnect (FinalOhmsLaw.Interaction.WirePlug,bool) (at Assets/Scripts/Interaction/TerminalSocket.cs:258)
+FinalOhmsLaw.Interaction.WirePlug:SnapToSocket (FinalOhmsLaw.Interaction.TerminalSocket,bool) (at Assets/Scripts/Interaction/WirePlug.cs:231)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier/<>c__DisplayClass0_0:<RunPhase4BVerification>b__2 () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:117)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:137)
+
+(Filename: Assets/Scripts/Interaction/TerminalSocket.cs Line: 258)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.SwitchLever:SetSwitchState (bool) (at Assets/Scripts/Interaction/SwitchLever.cs:87)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:138)
+
+[Assets/Scripts/Interaction/SwitchLever.cs line 87]
+
+[SwitchLever] Switch is now: OPEN (OFF)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.SwitchLever:SetSwitchState (bool) (at Assets/Scripts/Interaction/SwitchLever.cs:91)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:138)
+
+(Filename: Assets/Scripts/Interaction/SwitchLever.cs Line: 91)
+
+[LiveGraphDisplay] Cannot record measurement: BatteryValid=True, SwitchValid=False, CircuitValid=False, Current=0.00mA
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:253)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:140)
+
+(Filename: Assets/Scripts/Education/LiveGraphDisplay.cs Line: 253)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:254)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:140)
+
+[Assets/Scripts/Education/LiveGraphDisplay.cs line 254]
+
+PASS [TEST 2]: Open knife switch successfully prevented measurement recording.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:148)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 148)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.SwitchLever:SetSwitchState (bool) (at Assets/Scripts/Interaction/SwitchLever.cs:87)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:152)
+
+[Assets/Scripts/Interaction/SwitchLever.cs line 87]
+
+[SwitchLever] Switch is now: CLOSED (ON)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.SwitchLever:SetSwitchState (bool) (at Assets/Scripts/Interaction/SwitchLever.cs:91)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:152)
+
+(Filename: Assets/Scripts/Interaction/SwitchLever.cs Line: 91)
+
+[BatteryComponent] Battery is installed in bay: False
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Electrical.BatteryComponent:SetInstalledState (bool) (at Assets/Scripts/Electrical/BatteryComponent.cs:93)
+FinalOhmsLaw.Interaction.ComponentPlacementSocket:RemoveComponent () (at Assets/Scripts/Interaction/ComponentPlacementSocket.cs:142)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:153)
+
+(Filename: Assets/Scripts/Electrical/BatteryComponent.cs Line: 93)
+
+[LiveGraphDisplay] Cannot record measurement: BatteryValid=False, SwitchValid=True, CircuitValid=False, Current=0.00mA
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:253)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:156)
+
+(Filename: Assets/Scripts/Education/LiveGraphDisplay.cs Line: 253)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:254)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:156)
+
+[Assets/Scripts/Education/LiveGraphDisplay.cs line 254]
+
+PASS [TEST 3]: Removed battery successfully prevented measurement recording.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:164)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 164)
+
+Setting linear velocity of a kinematic body is not supported.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Rigidbody:set_linearVelocity (UnityEngine.Vector3)
+FinalOhmsLaw.Interaction.ComponentPlacementSocket:PlaceComponent (UnityEngine.GameObject) (at Assets/Scripts/Interaction/ComponentPlacementSocket.cs:77)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:168)
+
+[Assets/Scripts/XR/Editor/Phase4BVerifier.cs line 168]
+
+Setting angular velocity of a kinematic body is not supported.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Rigidbody:set_angularVelocity (UnityEngine.Vector3)
+FinalOhmsLaw.Interaction.ComponentPlacementSocket:PlaceComponent (UnityEngine.GameObject) (at Assets/Scripts/Interaction/ComponentPlacementSocket.cs:78)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:168)
+
+[Assets/Scripts/XR/Editor/Phase4BVerifier.cs line 168]
+
+[BatteryComponent] Battery is installed in bay: True
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Electrical.BatteryComponent:SetInstalledState (bool) (at Assets/Scripts/Electrical/BatteryComponent.cs:93)
+FinalOhmsLaw.Interaction.ComponentPlacementSocket:PlaceComponent (UnityEngine.GameObject) (at Assets/Scripts/Interaction/ComponentPlacementSocket.cs:87)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:168)
+
+(Filename: Assets/Scripts/Electrical/BatteryComponent.cs Line: 93)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.ComponentPlacementSocket:PlaceComponent (UnityEngine.GameObject) (at Assets/Scripts/Interaction/ComponentPlacementSocket.cs:97)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:168)
+
+[Assets/Scripts/XR/Editor/Phase4BVerifier.cs line 168]
+
+[ComponentPlacementSocket] Battery_Pack placed in Battery_Bay
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Interaction.ComponentPlacementSocket:PlaceComponent (UnityEngine.GameObject) (at Assets/Scripts/Interaction/ComponentPlacementSocket.cs:101)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:168)
+
+(Filename: Assets/Scripts/Interaction/ComponentPlacementSocket.cs Line: 101)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.RheostatKnob:SetResistance (single) (at Assets/Scripts/Interaction/RheostatKnob.cs:293)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:171)
+
+[Assets/Scripts/Interaction/RheostatKnob.cs line 293]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:272)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:178)
+
+[Assets/Scripts/Education/LiveGraphDisplay.cs line 272]
+
+[LiveGraphDisplay] Successfully recorded #1: R_rheo=20.0Ω, I=125.0mA, V=2.50V (at 17:56:40)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:283)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:178)
+
+(Filename: Assets/Scripts/Education/LiveGraphDisplay.cs Line: 283)
+
+PASS [TEST 4]: Valid reading #1 recorded: Rheostat=20Ω, Current=125mA, Voltage=2.5V
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:187)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 187)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.RheostatKnob:SetResistance (single) (at Assets/Scripts/Interaction/RheostatKnob.cs:293)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:197)
+
+[Assets/Scripts/Interaction/RheostatKnob.cs line 293]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:272)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:200)
+
+[Assets/Scripts/Education/LiveGraphDisplay.cs line 272]
+
+[LiveGraphDisplay] Successfully recorded #2: R_rheo=10.0Ω, I=166.7mA, V=3.33V (at 17:56:40)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:283)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:200)
+
+(Filename: Assets/Scripts/Education/LiveGraphDisplay.cs Line: 283)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.RheostatKnob:SetResistance (single) (at Assets/Scripts/Interaction/RheostatKnob.cs:293)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:203)
+
+[Assets/Scripts/Interaction/RheostatKnob.cs line 293]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:272)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:206)
+
+[Assets/Scripts/Education/LiveGraphDisplay.cs line 272]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.MeasurementTableDisplay:ShowCompletion () (at Assets/Scripts/Education/MeasurementTableDisplay.cs:378)
+FinalOhmsLaw.Education.MeasurementTableDisplay:AddMeasurement (FinalOhmsLaw.Education.ExperimentMeasurement) (at Assets/Scripts/Education/MeasurementTableDisplay.cs:209)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:281)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:206)
+
+[Assets/Scripts/Education/MeasurementTableDisplay.cs line 378]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.MeasurementTableDisplay:ShowCompletion () (at Assets/Scripts/Education/MeasurementTableDisplay.cs:378)
+FinalOhmsLaw.Education.MeasurementTableDisplay:AddMeasurement (FinalOhmsLaw.Education.ExperimentMeasurement) (at Assets/Scripts/Education/MeasurementTableDisplay.cs:209)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:281)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:206)
+
+[Assets/Scripts/Education/MeasurementTableDisplay.cs line 378]
+
+[ExperimentManager] ★ Experiment Completed: 3+ valid measurements recorded! ★
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Education.ExperimentManager:HandleMeasurementRecorded (FinalOhmsLaw.Education.ExperimentMeasurement) (at Assets/Scripts/Education/ExperimentManager.cs:200)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:281)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:206)
+
+(Filename: Assets/Scripts/Education/ExperimentManager.cs Line: 200)
+
+[LiveGraphDisplay] Successfully recorded #3: R_rheo=60.0Ω, I=62.5mA, V=1.25V (at 17:56:40)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:283)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:206)
+
+(Filename: Assets/Scripts/Education/LiveGraphDisplay.cs Line: 283)
+
+PASS [TEST 5a]: Point #2 at 10Ω recorded: I=166.67mA, V=3.33V
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:217)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 217)
+
+PASS [TEST 5b]: Point #3 at 60Ω recorded: I=62.50mA, V=1.25V
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:218)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 218)
+
+PASS [TEST 6]: MeasurementTableDisplay found. RowCount=3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:236)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 236)
+
+PASS [TEST 6b]: Table display rows match recorded measurements.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:244)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 244)
+
+PASS [TEST 7]: Graph marker container has 3 data point markers.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:257)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 257)
+
+[LiveGraphDisplay] Graph cleared.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Education.LiveGraphDisplay:ClearGraph () (at Assets/Scripts/Education/LiveGraphDisplay.cs:300)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:270)
+
+(Filename: Assets/Scripts/Education/LiveGraphDisplay.cs Line: 300)
+
+PASS [TEST 8]: Clear Measurements successfully emptied table rows and graph points.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:278)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 278)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.RheostatKnob:SetResistance (single) (at Assets/Scripts/Interaction/RheostatKnob.cs:293)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:283)
+
+[Assets/Scripts/Interaction/RheostatKnob.cs line 293]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:272)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:286)
+
+[Assets/Scripts/Education/LiveGraphDisplay.cs line 272]
+
+[LiveGraphDisplay] Successfully recorded #1: R_rheo=20.0Ω, I=125.0mA, V=2.50V (at 17:56:40)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:283)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:286)
+
+(Filename: Assets/Scripts/Education/LiveGraphDisplay.cs Line: 283)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.RheostatKnob:SetResistance (single) (at Assets/Scripts/Interaction/RheostatKnob.cs:293)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:293)
+
+[Assets/Scripts/Interaction/RheostatKnob.cs line 293]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:272)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:296)
+
+[Assets/Scripts/Education/LiveGraphDisplay.cs line 272]
+
+[LiveGraphDisplay] Successfully recorded #2: R_rheo=40.0Ω, I=83.3mA, V=1.67V (at 17:56:40)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:283)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:296)
+
+(Filename: Assets/Scripts/Education/LiveGraphDisplay.cs Line: 283)
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Interaction.RheostatKnob:SetResistance (single) (at Assets/Scripts/Interaction/RheostatKnob.cs:293)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:303)
+
+[Assets/Scripts/Interaction/RheostatKnob.cs line 293]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:272)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:306)
+
+[Assets/Scripts/Education/LiveGraphDisplay.cs line 272]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.MeasurementTableDisplay:ShowCompletion () (at Assets/Scripts/Education/MeasurementTableDisplay.cs:378)
+FinalOhmsLaw.Education.MeasurementTableDisplay:AddMeasurement (FinalOhmsLaw.Education.ExperimentMeasurement) (at Assets/Scripts/Education/MeasurementTableDisplay.cs:209)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:281)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:306)
+
+[Assets/Scripts/Education/MeasurementTableDisplay.cs line 378]
+
+Destroy may not be called from edit mode! Use DestroyImmediate instead.
+Destroying an object in edit mode destroys it permanently.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:Destroy (UnityEngine.Object,single)
+UnityEngine.AudioSource:PlayClipAtPoint (UnityEngine.AudioClip,UnityEngine.Vector3,single)
+FinalOhmsLaw.Audio.ProceduralAudioUtility:PlayClipAt (UnityEngine.AudioClip,UnityEngine.Vector3,single) (at Assets/Scripts/Audio/ProceduralAudioUtility.cs:71)
+FinalOhmsLaw.Education.MeasurementTableDisplay:ShowCompletion () (at Assets/Scripts/Education/MeasurementTableDisplay.cs:378)
+FinalOhmsLaw.Education.MeasurementTableDisplay:AddMeasurement (FinalOhmsLaw.Education.ExperimentMeasurement) (at Assets/Scripts/Education/MeasurementTableDisplay.cs:209)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:281)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:306)
+
+[Assets/Scripts/Education/MeasurementTableDisplay.cs line 378]
+
+[ExperimentManager] ★ Experiment Completed: 3+ valid measurements recorded! ★
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Education.ExperimentManager:HandleMeasurementRecorded (FinalOhmsLaw.Education.ExperimentMeasurement) (at Assets/Scripts/Education/ExperimentManager.cs:200)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:281)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:306)
+
+(Filename: Assets/Scripts/Education/ExperimentManager.cs Line: 200)
+
+[LiveGraphDisplay] Successfully recorded #3: R_rheo=80.0Ω, I=50.0mA, V=1.00V (at 17:56:40)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.Education.LiveGraphDisplay:TryRecordCurrentMeasurement () (at Assets/Scripts/Education/LiveGraphDisplay.cs:283)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:306)
+
+(Filename: Assets/Scripts/Education/LiveGraphDisplay.cs Line: 283)
+
+PASS [TEST 9]: Experiment Completion successfully verified: 3 readings recorded, IsComplete=True.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:314)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 314)
+
+PASS [TEST 10a]: RheostatKnob retains XRSimpleInteractable.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:325)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 325)
+
+PASS [TEST 10b]: Rheostat knob Rigidbody is kinematic and constrained.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:335)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 335)
+
+=================================================
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:338)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 338)
+
+=== PHASE 4B VERIFICATION COMPLETED: Total Failures = 0 ===
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:339)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 339)
+
+=================================================
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FinalOhmsLaw.XR.Editor.Phase4BVerifier:RunPhase4BVerification () (at Assets/Scripts/XR/Editor/Phase4BVerifier.cs:340)
+
+(Filename: Assets/Scripts/XR/Editor/Phase4BVerifier.cs Line: 340)
+
+Curl error 42: Callback aborted
+Request timed out while processing request "https://public-cdn.cloud.unity3d.com/config/production", HTTP error code 0
+.[UnityConnect] Request timed out.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Alfiya-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Alfiya channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+abort_threads: Failed aborting id: 000000000000560C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000008578, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000560C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000008578, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 3856
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795350401683,"processId":37044,"allocatedMemory":14568134,"memoryLabels":[{"Default":29313},{"Permanent":15236},{"NewDelete":67897},{"Thread":4230384},{"Manager":33085},{"VertexData":8},{"Geometry":816},{"Texture":160},{"Shader":80533},{"Material":24},{"GfxDevice":55257},{"Animation":392},{"Audio":2664},{"FreeType":8},{"FontEngine":736},{"Physics":2090},{"Physics2D":16},{"Serialization":656},{"Input":14984},{"JobScheduler":33024},{"TextLib":216},{"Mono":32},{"MonoCode":64},{"ScriptingNativeRuntime":155060},{"BaseObject":1620208},{"Resource":1336},{"Renderer":3000},{"Transform":4685},{"File":3937},{"WebCam":616},{"Culling":32},{"Terrain":11394},{"Wind":24},{"STL":40},{"String":11819},{"DynamicArray":121269},{"HashMap":76476},{"Utility":2660278},{"Curl":1712},{"PoolAlloc":2152},{"AI":80},{"TypeTree":5341},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7792},{"Director":8240},{"CloudService":7920},{"WebRequest":845},{"VR":48282},{"SceneManager":504},{"Video":64},{"LazyScriptCache":32},{"Camera":17},{"Secure":2113},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":48},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":384},{"Hierarchy":608},{"CoreStats":13032},{"Identifiers":12960},{"Gui":96},{"EditorUtility":126708},{"VersionControl":4},{"Undo":947},{"AssetDatabase":4696463},{"EditorGi":328},{"UnityConnect":29208},{"Upm":1896},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":212},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2871},{"Licensing":664},{"AssetReference":32},{"IPCStream":32}]}
+~StackAllocator(ALLOC_TEMP_MAIN) m_LastAlloc not NULL. Did you forget to call FreeAllStackAllocations()? To get more information, run app with -diag-temp-memory-leak-validation cmd line argument
